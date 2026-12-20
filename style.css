@@ -370,3 +370,384 @@ body{width:100%;min-height:100vh;background:radial-gradient(circle at 10% 8%,rgb
 .barangay-gallery-button:hover,.barangay-gallery-button:focus-visible{background:#0B1B30;outline:2px solid #CBD5E1;outline-offset:2px}
 .barangay-gallery-counter{color:#64748B;font-size:.75rem;font-weight:700;white-space:nowrap}
 @media(max-width:600px){.barangay-gallery{padding:12px;margin-bottom:22px}.barangay-gallery-frame{height:clamp(180px,52vw,280px)}.barangay-gallery-button{padding:8px 10px}.barangay-gallery-title{font-size:.9rem}}
+
+/* Final visual system: Deep Navy, Royal Blue, Primary Blue, Periwinkle, Light Blue, White. */
+:root{
+  --ink:#101F46;
+  --muted:#4B5F87;
+  --paper:#FFFFFF;
+  --card:#FFFFFF;
+  --line:#DCE7FF;
+  --accent:#829EF1;
+  --deep:#101F46;
+  --royal:#244B91;
+  --primary:#527DE0;
+  --periwinkle:#829EF1;
+  --light-blue:#DCE7FF;
+  --sans:'Lato',Arial,sans-serif;
+  --display:'Lato',Arial,sans-serif;
+  --serif:'Lato',Arial,sans-serif;
+}
+body{background:linear-gradient(180deg,#FFFFFF 0%,#DCE7FF 48%,#FFFFFF 100%);color:#101F46}
+.site-header{background:#FFFFFF;border-bottom-color:#DCE7FF}
+.brand,.nav-links a,.text-link,.project-link{color:#101F46}
+.nav-links a:hover,.text-link:hover,.project-link:hover,.contact-details a:hover{color:#527DE0}
+.nav-cta{border-color:#244B91}
+.button-primary,.view-project-btn,.barangay-gallery-button{background:#244B91;border-color:#244B91;color:#FFFFFF}
+.button-primary:hover,.view-project-btn:hover,.barangay-gallery-button:hover,.barangay-gallery-button:focus-visible{background:#101F46;border-color:#101F46}
+.button-ghost{border-color:#829EF1;color:#101F46}
+.button-ghost:hover{border-color:#244B91;background:#DCE7FF}
+.section-label{border-top-color:#DCE7FF;color:#4B5F87}
+.section-label span:first-child,.project-number{color:#244B91}
+.projects{background:linear-gradient(135deg,#DCE7FF 0%,#FFFFFF 46%,#DCE7FF 100%);color:#101F46}
+.projects .section-label{border-top-color:#829EF1;color:#4B5F87}
+.projects .section-label span:first-child{color:#101F46}
+.project-card,.skill-card,.capability-card,.work-card,.ai-tool-card{background:#FFFFFF;border-color:#DCE7FF;box-shadow:0 12px 30px rgba(16,31,70,.08)}
+.project-card:hover,.skill-card:hover,.capability-card:hover,.work-card:hover,.ai-tool-card:hover{border-color:#829EF1;box-shadow:0 18px 38px rgba(36,75,145,.14)}
+.projects .project-image{background:linear-gradient(135deg,#244B91 0%,#527DE0 52%,#829EF1 100%)}
+.project-image-one,.project-image-two,.project-image-three,.project-image-puppetz{background:linear-gradient(135deg,#244B91 0%,#527DE0 52%,#829EF1 100%)}
+.project-number{background:#DCE7FF;border-color:#829EF1}
+.tag-list span,.skill-tags span,.responsibility-list span{background:#DCE7FF;border-color:#829EF1;color:#101F46}
+.tag-list span:hover,.skill-tags span:hover,.responsibility-list span:hover{background:#FFFFFF;border-color:#244B91;color:#244B91}
+.contact-box{background:#101F46;color:#FFFFFF}
+.contact-copy .eyebrow{color:#829EF1}
+.contact-details a{color:#829EF1;border-bottom-color:#527DE0}
+.contact-form .button{background:#829EF1;border-color:#829EF1;color:#101F46}
+.footer{border-top-color:#DCE7FF;color:#4B5F87}
+.portrait-frame,.floating-card,.mock-window,.details-content,.barangay-gallery,.barangay-lightbox-gallery,.elista-lightbox-gallery,#puppetz-lightbox .lightbox-content{border-color:#DCE7FF}
+.barangay-gallery{background:#FFFFFF}
+.barangay-gallery-button{box-shadow:0 6px 16px rgba(16,31,70,.14)}
+.details-modal-close,.lightbox-close{background:#244B91;color:#FFFFFF;border-color:#DCE7FF}
+.details-modal-close:hover,.details-modal-close:focus-visible,.lightbox-close:hover{background:#101F46;color:#FFFFFF}
+.status-dot{background:#527DE0;box-shadow:0 0 0 5px #DCE7FF}
+.hero-title span{color:#527DE0;background:transparent}.skill-indicator span{background:#527DE0}
+.skill-icon,.capability-icon,.work-icon{background:#DCE7FF;color:#244B91}
+.capability-card{border-top-color:#527DE0}
+.timeline-current{background:#DCE7FF;border-left-color:#829EF1}
+.timeline-badge{background:#244B91;color:#FFFFFF;border-color:#244B91}
+.work-industry{background:#DCE7FF;color:#4B5F87}
+.responsibility-panel{background:#101F46;color:#FFFFFF}
+.responsibility-list span{border-color:#829EF1;color:#DCE7FF;background:transparent}
+.ai-tool-card .ai-tool-label{color:#244B91}
+.ai-gemini,.ai-claude,.ai-codex{background:#DCE7FF;color:#244B91}
+.orbit{border-color:#527DE0}.orbit-two{border-color:#DCE7FF}.orbit-dot{background:#244B91;box-shadow:35px 90px #FFFFFF,-50px 70px #829EF1}
+.chart{border-color:#829EF1}.chart i{background:#527DE0}
+.mock-window{background:#FFFFFF;box-shadow:10px 13px 0 rgba(16,31,70,.18)}.mock-window i{background:#829EF1}.mock-window b{background:#244B91}.mock-window strong{background:#DCE7FF}
+
+/* Keep navigation visible and reserve space for anchored sections. */
+html{scroll-padding-top:86px}
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.97);box-shadow:0 4px 18px rgba(16,31,70,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nav-toggle span{background:#101F46}
+.nav-links{background:#FFFFFF}
+.nav-links a{color:#101F46}
+.nav-links .nav-cta{color:#101F46!important;background:#DCE7FF;border-color:#244B91}
+.nav-links .nav-cta:hover{color:#FFFFFF!important;background:#244B91;border-color:#244B91}
+section[id],.section[id]{scroll-margin-top:86px}
+@media(max-width:900px){html{scroll-padding-top:75px}.site-header{top:0}.site-header+main section[id],.site-header+main .section[id]{scroll-margin-top:75px}}
+
+/* Context-aware typography colors. */
+body{color:#334155}
+h1,h2,h3,h4,.section-title,.project-content h3,.skill-card h3,.capability-card h3,.work-card h3,.timeline h3,.ai-tool-card h3{color:#101F46}
+p,.about-copy,.hero-intro,.section-note,.skill-card p,.capability-card p,.work-card>p,.timeline small,.footer{color:#475569}
+.hero-meta,.project-number,.work-industry,.ai-tool-label,.edit-note{color:#475569}
+.eyebrow,.hero-title,.section-label span:first-child,.project-role strong{color:#244B91}
+.projects .project-content{color:#FFFFFF}
+.projects .project-content h3{color:#FFFFFF}
+.projects .project-content>p:not(.project-number){color:#E2E8F0}
+.projects .project-content .project-role{color:#E2E8F0!important}
+.projects .project-content .project-number{color:#101F46;background:#FFFFFF}
+.projects .project-content .tag-list span{color:#244B91;background:#FFFFFF;border-color:#DCE7FF}
+.projects .project-content .project-link{color:#FFFFFF}
+.details-content{color:#334155;background:#FFFFFF}
+.details-content h4{color:#101F46}
+.details-content small,.generated-feature-list span{color:#64748B}
+.contact-box h2,.contact-box h3{color:#FFFFFF}
+.contact-box p:not(.eyebrow),.contact-box label{color:#CBD5E1}
+.contact-box .contact-details a,.contact-box .form-status.is-success{color:#829EF1}
+.contact-form input,.contact-form textarea{color:#FFFFFF}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#CBD5E1}
+.footer p,.footer a{color:#64748B}
+
+/* Shared MQ brand mark for header and footer. */
+.brand{display:inline-flex;align-items:center;color:#101F46;letter-spacing:0}
+.brand span{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:36px;
+  height:36px;
+  flex:0 0 36px;
+  margin:0;
+  border:1px solid #527DE0;
+  border-radius:50%;
+  background:#101F46;
+  color:#FFFFFF;
+  font:900 .82rem/1 'Lato',Arial,sans-serif;
+  letter-spacing:0;
+  box-shadow:0 4px 12px rgba(16,31,70,.16);
+  transition:background .2s,border-color .2s,transform .2s,box-shadow .2s;
+}
+.brand:hover span,.brand:focus-visible span{background:#244B91;border-color:#829EF1;transform:translateY(-1px);box-shadow:0 6px 16px rgba(36,75,145,.22)}
+@media(max-width:600px){.brand span{width:32px;height:32px;flex-basis:32px;font-size:.75rem}}
+
+/* Page-level blue atmosphere, continuous behind all regular sections. */
+html{
+  min-height:100%;
+  background:#EEF3FF;
+}
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at 8% 4%,rgba(130,158,241,.58),transparent 24%),
+    radial-gradient(circle at 92% 12%,rgba(82,125,224,.42),transparent 28%),
+    radial-gradient(circle at 48% 46%,rgba(169,187,255,.38),transparent 34%),
+    radial-gradient(circle at 14% 88%,rgba(36,75,145,.22),transparent 26%),
+    radial-gradient(circle at 86% 82%,rgba(130,158,241,.3),transparent 30%),
+    linear-gradient(135deg,#DCE7FF 0%,#EEF3FF 23%,#A9BBFF 50%,#DCE7FF 76%,#EEF3FF 100%);
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-attachment:fixed;
+}
+.hero,.about,.skills,.projects,.experience{background:transparent}
+@media(max-width:767px){
+  body{
+    background-attachment:scroll;
+    background-size:100% 100%;
+  }
+}
+
+/* Glass navigation treatment over the page gradient. */
+.site-header{
+  background:rgba(240,244,255,.82);
+  border-bottom:1px solid rgba(255,255,255,.72);
+  box-shadow:0 4px 18px rgba(16,31,70,.06);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+.nav-links{background:transparent;border:0;box-shadow:none}
+.nav-links a{color:#101F46;transition:color .2s,background .2s,border-color .2s,transform .2s}
+.nav-links a:not(.nav-cta){background:transparent}
+.nav-links a:not(.nav-cta):hover,.nav-links a:not(.nav-cta):focus-visible{color:#244B91}
+.nav-links a:not(.nav-cta)::after{content:'';display:block;height:2px;width:0;margin:3px auto 0;border-radius:999px;background:#244B91;transition:width .2s ease}
+.nav-links a:not(.nav-cta):hover::after,.nav-links a:not(.nav-cta):focus-visible::after{width:100%}
+.nav-links a:not(.nav-cta):focus-visible{outline:2px solid #829EF1;outline-offset:5px}
+.nav-links .nav-cta{background:#244B91;border:1px solid #244B91;color:#FFFFFF!important;box-shadow:none}
+.nav-links .nav-cta:hover,.nav-links .nav-cta:focus-visible{background:#101F46;border-color:#101F46;color:#FFFFFF!important;transform:translateY(-1px);outline:none}
+.nav-toggle{color:#101F46}
+.nav-toggle span{background:#101F46}
+@media(max-width:900px){
+  .nav-links{
+    background:rgba(240,244,255,.9);
+    border-bottom:1px solid rgba(255,255,255,.72);
+    box-shadow:0 12px 24px rgba(16,31,70,.08);
+    backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+  }
+  .nav-links a:not(.nav-cta):focus-visible{outline-offset:2px}
+}
+
+/* Typography colors for the vibrant blue background system. */
+:root{
+  --type-deep:#101F46;
+  --type-slate:#243653;
+  --type-muted:#526783;
+  --type-royal:#244B91;
+  --type-periwinkle:#829EF1;
+  --type-soft:#A9BBFF;
+  --type-white:#FFFFFF;
+  --type-light:#F1F5F9;
+}
+body{color:var(--type-slate)}
+.site-header .nav-links a{color:var(--type-deep)}
+.site-header .nav-links a:not(.nav-cta):hover,.site-header .nav-links a:not(.nav-cta):focus-visible{color:#527DE0}
+.site-header .nav-links .nav-cta{color:var(--type-white)!important;background:var(--type-royal);border-color:var(--type-royal)}
+
+/* Hero text sits directly over the blue gradient. */
+.hero h1,.hero h1 em,.hero-title,.hero-title span{color:var(--type-white)}
+.hero-intro,.hero-meta{color:var(--type-light)}
+.hero-intro strong,.hero-meta strong{color:var(--type-white)}
+.hero .eyebrow{color:var(--type-soft)}
+
+/* Light gradient and white content areas. */
+.about h2,.skills h2,.capabilities h2,.experience h2,.section-title{color:var(--type-deep)}
+.about h2 em,.skills h2 em,.capabilities h2 em,.experience h2 em,.section-title em{color:var(--type-royal)}
+.about-copy,.about-copy p,.section-note,.skill-card p,.capability-card p,.work-card>p,.timeline small,.edit-note{color:var(--type-muted)}
+.about-copy strong,.large-copy,.timeline p{color:var(--type-slate)}
+.section-label{color:var(--type-muted)}
+.section-label span:first-child,.eyebrow,.hero-title span{color:var(--type-royal)}
+
+/* Skills, tools, and tags. */
+.skill-card h3,.capability-card h3,.work-card h3,.ai-tool-card h3{color:var(--type-deep)}
+.skill-icon,.capability-icon,.work-icon{color:var(--type-royal)}
+.skill-tags span,.tag-list span,.responsibility-list span{color:var(--type-royal)}
+.skill-card small,.work-industry,.ai-tool-label{color:var(--type-muted)}
+
+/* Project explanation panels remain dark, so their text stays light. */
+.projects .project-content h3{color:var(--type-white)}
+.projects .project-content>p:not(.project-number),.projects .project-content .project-role{color:var(--type-light)!important}
+.projects .project-content .project-number{color:var(--type-deep)}
+.projects .project-content .tag-list span{color:var(--type-royal)}
+.projects .project-content .project-link{color:var(--type-white)}
+.project-image{color:var(--type-white)}
+.details-content{color:var(--type-slate)}
+.details-content h4,.feature-grid b,.generated-feature-list>strong{color:var(--type-royal)}
+.details-content small,.feature-grid small,.generated-feature-list span{color:var(--type-muted)}
+
+/* Contact and other dark panels. */
+.contact-box h2,.contact-box h3{color:var(--type-white)}
+.contact-box p:not(.eyebrow),.contact-box label{color:#E2E8F0}
+.contact-box .contact-details a,.contact-box .form-status.is-success{color:var(--type-soft)}
+.contact-form input,.contact-form textarea{color:var(--type-white)}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#CBD5E1}
+.responsibility-panel h3{color:var(--type-white)}
+.responsibility-list span{color:#E2E8F0}
+.footer,.footer p,.footer a{color:var(--type-muted)}
+
+/* Let Selected Work share the page background instead of appearing as a panel. */
+.projects{
+  background:transparent;
+  background-image:none;
+  box-shadow:none;
+  border:0;
+}
+/* Match the Introduction text to the name color */
+.hero-intro,
+.hero-intro p,
+.hero-intro strong {
+  color: #0D2340 !important;
+}
+/* Match Introduction and Hero Meta text to the name color */
+.hero-intro,
+.hero-intro p,
+.hero-intro strong,
+.hero-meta,
+.hero-meta strong {
+  color: #0D2340 !important;
+}
+/* Match Available for opportunities with the name color */
+.hero .eyebrow {
+  color: #0D2340 !important;
+}
+/* Dark text for elements directly on gradient backgrounds */
+.gradient-bg,
+.gradient-bg * {
+  color: #0D2340 !important;
+}
+
+/* Preserve original text colors inside containers */
+.gradient-bg .container *,
+.gradient-bg .card *,
+.gradient-bg .project-card *,
+.gradient-bg .glass-card * {
+  color: inherit;
+}
+/* FIXED HEADER - ALWAYS VISIBLE */
+header,
+.site-header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 99999 !important;
+  transform: none !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* Prevent content from going underneath the header */
+body {
+  padding-top: 90px;
+}
+/* RESPONSIVE GRADIENT BACKGROUND FIX */
+
+html {
+    min-height: 100%;
+    background: #f5f7f3;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    margin: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 10% 10%,
+            rgba(130, 190, 255, 0.35) 0%,
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 90% 30%,
+            rgba(170, 210, 255, 0.30) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 50% 90%,
+            rgba(190, 220, 255, 0.35) 0%,
+            transparent 55%
+        ),
+        linear-gradient(
+            135deg,
+            #f5f7f3 0%,
+            #e8f2ff 45%,
+            #d7eaff 100%
+        );
+
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+}
+
+/* Keep sections transparent to show the main gradient */
+
+section,
+header,
+main,
+footer {
+    background-color: transparent;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+        background-size: cover;
+        min-height: 100vh;
+        min-height: 100svh;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    html,
+    body {
+        min-height: 100%;
+    }
+
+    body {
+        background:
+            radial-gradient(
+                ellipse at 10% 10%,
+                rgba(130, 190, 255, 0.35) 0%,
+                transparent 45%
+            ),
+            radial-gradient(
+                ellipse at 90% 35%,
+                rgba(170, 210, 255, 0.30) 0%,
+                transparent 50%
+            ),
+            linear-gradient(
+                135deg,
+                #f5f7f3 0%,
+                #e8f2ff 50%,
+                #d7eaff 100%
+            );
+
+        background-repeat: no-repeat;
+        background-attachment: scroll;
+        background-size: cover;
+    }
+}
